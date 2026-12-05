@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install numpy pandas scikit-learn scipy matplotlib joblib pytest
+      - name: Unit tests
+        run: pytest -q
+      - name: Pipeline smoke test on synthetic data
+        run: |
+          python scripts/make_demo_data.py
+          python -m src.ingest --input data/synthetic/sample_emails.csv --output data/processed/emails.csv
+          python -m src.split --input data/processed/emails.csv --outdir data/processed --include-synthetic
+          python -m src.train --model hybrid --data data/processed --out models/baseline_b.joblib
+          python -m src.evaluate --model models/baseline_b.joblib --split val

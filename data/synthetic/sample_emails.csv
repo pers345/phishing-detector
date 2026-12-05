@@ -1,0 +1,578 @@
+label,subject,body,sender,reply_to,spf,dkim,dmarc,n_attachments,source,synthetic
+0,Quotation for injection-moulded covers - RFQ 42073,"Hello,
+Please find our quotation for 2347 pcs of injection-moulded covers as requested in RFQ 42073. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 47606 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, nordic-castings",billing@nordiccastings.example,billing@nordiccastings.example,fail,fail,unknown,0,demo,True
+0,Shipment confirmation PO 49440,"Hi,
+PO 49440 for 3972 injection-moulded covers left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@gmail.com,payments.desk@gmail.com,unknown,fail,unknown,0,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@gmail.com,payments.desk@gmail.com,pass,unknown,fail,1,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://203.0.113.223/login and log in with your plant account to verify.,billing@summitsteel.example,payments.desk@gmail.com,softfail,unknown,unknown,0,demo,True
+0,Quotation for injection-moulded covers - RFQ 41229,"Hello,
+Please find our quotation for 1382 pcs of injection-moulded covers as requested in RFQ 41229. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+0,Shipment confirmation PO 43923,"Hi,
+PO 43923 for 574 PCB assemblies left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,pass,0,demo,True
+0,Updated drawing rev C for bearing housings,"Hello quality team,
+We uploaded revision C of the bearing housings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,pass,0,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 44106 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, summit-steel",billing@summit-steel.example,billing@summit-steel.example,unknown,unknown,fail,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Updated drawing rev C for aluminium castings,"Hello quality team,
+We uploaded revision C of the aluminium castings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,1,demo,True
+0,Invoice for PO 43073,"Dear accounts payable,
+Attached is the invoice for PO 43073. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,1,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://secure-kestrel-electronics.example/verify and log in with your plant account to verify.,billing@kestrel-electronicz.example,billing@kestrel-electronicz.example,fail,unknown,unknown,0,demo,True
+0,Quotation for bearing housings - RFQ 48042,"Hello,
+Please find our quotation for 940 pcs of bearing housings as requested in RFQ 48042. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+0,Quotation for aluminium castings - RFQ 45582,"Hello,
+Please find our quotation for 1610 pcs of aluminium castings as requested in RFQ 45582. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+0,Quotation for injection-moulded covers - RFQ 44371,"Hello,
+Please find our quotation for 2886 pcs of injection-moulded covers as requested in RFQ 44371. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+0,Updated drawing rev C for injection-moulded covers,"Hello quality team,
+We uploaded revision C of the injection-moulded covers drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+1,Your shipment is on hold at customs,Your consignment of PCB assemblies is on hold pending customs payment. Confirm your credentials at http://docs-share.example/po42695 today or the delivery will be returned.,billing@kestrel-electronics-portal.example,payments.desk@gmail.com,fail,unknown,fail,0,demo,True
+0,Updated drawing rev C for bearing housings,"Hello quality team,
+We uploaded revision C of the bearing housings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://bit.ly/3xQ45381 and log in with your plant account to verify.,billing@gmail.com,payments.desk@gmail.com,fail,unknown,unknown,0,demo,True
+0,Updated drawing rev C for PCB assemblies,"Hello quality team,
+We uploaded revision C of the PCB assemblies drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+0,Shipment confirmation PO 40400,"Hi,
+PO 40400 for 478 bearing housings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,0,demo,True
+0,Invoice for PO 49481,"Dear accounts payable,
+Attached is the invoice for PO 49481. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 42815 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, acme-bearings",billing@acme-bearings-portal.example,payments.desk@gmail.com,fail,fail,unknown,1,demo,True
+0,Shipment confirmation PO 48928,"Hi,
+PO 48928 for 3536 steel brackets left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+0,Invoice for PO 42851,"Dear accounts payable,
+Attached is the invoice for PO 42851. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+0,Invoice for PO 41588,"Dear accounts payable,
+Attached is the invoice for PO 41588. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+1,Purchase order 49783 - action required,"Hello,
+Please review the attached purchase order 49783 for M8 hex bolts and confirm within 24 hours. Sign in to view the document: http://secure-acme-bearings.example/verify
+Regards",billing@acme-bearingz.example,billing@acme-bearingz.example,softfail,fail,fail,1,demo,True
+0,Updated drawing rev C for steel brackets,"Hello quality team,
+We uploaded revision C of the steel brackets drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,unknown,1,demo,True
+0,Invoice for PO 41494,"Dear accounts payable,
+Attached is the invoice for PO 41494. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,0,demo,True
+0,Quotation for M8 hex bolts - RFQ 42442,"Hello,
+Please find our quotation for 4569 pcs of M8 hex bolts as requested in RFQ 42442. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,0,demo,True
+0,Shipment confirmation PO 45491,"Hi,
+PO 45491 for 865 injection-moulded covers left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,0,demo,True
+0,Updated drawing rev C for bearing housings,"Hello quality team,
+We uploaded revision C of the bearing housings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,0,demo,True
+1,Purchase order 45724 - action required,"Hello,
+Please review the attached purchase order 45724 for PCB assemblies and confirm within 24 hours. Sign in to view the document: http://203.0.113.188/login
+Regards",billing@kestrel-electronicz.example,billing@kestrel-electronicz.example,softfail,unknown,fail,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,1,demo,True
+1,Your shipment is on hold at customs,Your consignment of aluminium castings is on hold pending customs payment. Confirm your credentials at http://secure-summit-steel.example/verify today or the delivery will be returned.,billing@summit-steel.example,payments.desk@gmail.com,fail,unknown,unknown,0,demo,True
+0,Updated drawing rev C for aluminium castings,"Hello quality team,
+We uploaded revision C of the aluminium castings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,pass,1,demo,True
+0,Updated drawing rev C for aluminium castings,"Hello quality team,
+We uploaded revision C of the aluminium castings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,1,demo,True
+0,Updated drawing rev C for bearing housings,"Hello quality team,
+We uploaded revision C of the bearing housings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+0,Updated drawing rev C for aluminium castings,"Hello quality team,
+We uploaded revision C of the aluminium castings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,1,demo,True
+1,Purchase order 43862 - action required,"Hello,
+Please review the attached purchase order 43862 for aluminium castings and confirm within 24 hours. Sign in to view the document: http://secure-kestrel-electronics.example/verify
+Regards",billing@kestrel-electronics-portal.example,billing@kestrel-electronics-portal.example,unknown,fail,unknown,0,demo,True
+0,Quotation for injection-moulded covers - RFQ 44956,"Hello,
+Please find our quotation for 4433 pcs of injection-moulded covers as requested in RFQ 44956. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,0,demo,True
+0,Updated drawing rev C for bearing housings,"Hello quality team,
+We uploaded revision C of the bearing housings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,0,demo,True
+0,Quotation for injection-moulded covers - RFQ 47633,"Hello,
+Please find our quotation for 3506 pcs of injection-moulded covers as requested in RFQ 47633. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,pass,1,demo,True
+1,Purchase order 49785 - action required,"Hello,
+Please review the attached purchase order 49785 for aluminium castings and confirm within 24 hours. Sign in to view the document: http://203.0.113.41/login
+Regards",billing@delta-fastenerz.example,billing@delta-fastenerz.example,pass,fail,unknown,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Shipment confirmation PO 47438,"Hi,
+PO 47438 for 683 PCB assemblies left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,0,demo,True
+0,Quotation for steel brackets - RFQ 43733,"Hello,
+Please find our quotation for 2470 pcs of steel brackets as requested in RFQ 43733. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+1,Purchase order 47277 - action required,"Hello,
+Please review the attached purchase order 47277 for injection-moulded covers and confirm within 24 hours. Sign in to view the document: http://docs-share.example/po47277
+Regards",billing@summit-steel.example,billing@summit-steel.example,unknown,unknown,fail,0,demo,True
+0,Shipment confirmation PO 43450,"Hi,
+PO 43450 for 2908 injection-moulded covers left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+0,Shipment confirmation PO 49105,"Hi,
+PO 49105 for 4086 steel brackets left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,0,demo,True
+0,Shipment confirmation PO 41245,"Hi,
+PO 41245 for 4950 bearing housings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+0,Shipment confirmation PO 48317,"Hi,
+PO 48317 for 1729 PCB assemblies left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,0,demo,True
+1,Purchase order 48864 - action required,"Hello,
+Please review the attached purchase order 48864 for M8 hex bolts and confirm within 24 hours. Sign in to view the document: http://bit.ly/3xQ48864
+Regards",billing@gmail.com,payments.desk@gmail.com,softfail,pass,fail,0,demo,True
+0,Invoice for PO 40653,"Dear accounts payable,
+Attached is the invoice for PO 40653. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,0,demo,True
+0,Updated drawing rev C for injection-moulded covers,"Hello quality team,
+We uploaded revision C of the injection-moulded covers drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Quotation for M8 hex bolts - RFQ 40828,"Hello,
+Please find our quotation for 4528 pcs of M8 hex bolts as requested in RFQ 40828. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,pass,0,demo,True
+0,Quotation for aluminium castings - RFQ 40317,"Hello,
+Please find our quotation for 4518 pcs of aluminium castings as requested in RFQ 40317. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,0,demo,True
+0,Updated drawing rev C for injection-moulded covers,"Hello quality team,
+We uploaded revision C of the injection-moulded covers drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,unknown,1,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@acmebearings.example,payments.desk@gmail.com,fail,fail,unknown,0,demo,True
+0,Quotation for bearing housings - RFQ 44499,"Hello,
+Please find our quotation for 3703 pcs of bearing housings as requested in RFQ 44499. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://bit.ly/3xQ48229 and log in with your plant account to verify.,billing@acme-bearingz.example,billing@acme-bearingz.example,pass,fail,fail,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://203.0.113.180/login and log in with your plant account to verify.,billing@nordiccastings.example,payments.desk@gmail.com,fail,fail,fail,0,demo,True
+1,Your shipment is on hold at customs,Your consignment of bearing housings is on hold pending customs payment. Confirm your credentials at http://secure-summit-steel.example/verify today or the delivery will be returned.,billing@summit-steel-portal.example,payments.desk@gmail.com,fail,fail,fail,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 49131 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, nordic-castings",billing@gmail.com,payments.desk@gmail.com,fail,unknown,unknown,1,demo,True
+0,Updated drawing rev C for M8 hex bolts,"Hello quality team,
+We uploaded revision C of the M8 hex bolts drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,1,demo,True
+0,Shipment confirmation PO 44065,"Hi,
+PO 44065 for 2285 steel brackets left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,1,demo,True
+0,Quotation for M8 hex bolts - RFQ 49489,"Hello,
+Please find our quotation for 4541 pcs of M8 hex bolts as requested in RFQ 49489. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://203.0.113.29/login and log in with your plant account to verify.,billing@delta-fastenerz.example,payments.desk@gmail.com,unknown,pass,unknown,0,demo,True
+0,Quotation for PCB assemblies - RFQ 47140,"Hello,
+Please find our quotation for 4078 pcs of PCB assemblies as requested in RFQ 47140. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 47269 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, acme-bearings",billing@acmebearings.example,billing@acmebearings.example,unknown,fail,unknown,0,demo,True
+0,Updated drawing rev C for injection-moulded covers,"Hello quality team,
+We uploaded revision C of the injection-moulded covers drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Invoice for PO 40035,"Dear accounts payable,
+Attached is the invoice for PO 40035. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+0,Invoice for PO 44982,"Dear accounts payable,
+Attached is the invoice for PO 44982. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,1,demo,True
+0,Quotation for M8 hex bolts - RFQ 46565,"Hello,
+Please find our quotation for 4128 pcs of M8 hex bolts as requested in RFQ 46565. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,0,demo,True
+0,Shipment confirmation PO 47373,"Hi,
+PO 47373 for 2223 aluminium castings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+1,Purchase order 41527 - action required,"Hello,
+Please review the attached purchase order 41527 for aluminium castings and confirm within 24 hours. Sign in to view the document: http://secure-acme-bearings.example/verify
+Regards",billing@acmebearings.example,billing@acmebearings.example,unknown,pass,fail,0,demo,True
+0,Invoice for PO 40685,"Dear accounts payable,
+Attached is the invoice for PO 40685. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,1,demo,True
+0,Quotation for steel brackets - RFQ 46561,"Hello,
+Please find our quotation for 4606 pcs of steel brackets as requested in RFQ 46561. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,0,demo,True
+1,Purchase order 46484 - action required,"Hello,
+Please review the attached purchase order 46484 for PCB assemblies and confirm within 24 hours. Sign in to view the document: http://secure-orion-plastics.example/verify
+Regards",billing@orionplastics.example,payments.desk@gmail.com,softfail,fail,fail,1,demo,True
+0,Shipment confirmation PO 49083,"Hi,
+PO 49083 for 1142 PCB assemblies left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@acme-bearings-portal.example,payments.desk@gmail.com,pass,unknown,fail,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+1,Purchase order 47967 - action required,"Hello,
+Please review the attached purchase order 47967 for bearing housings and confirm within 24 hours. Sign in to view the document: http://203.0.113.59/login
+Regards",billing@nordic-castings-portal.example,billing@nordic-castings-portal.example,unknown,fail,fail,1,demo,True
+0,Updated drawing rev C for bearing housings,"Hello quality team,
+We uploaded revision C of the bearing housings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,pass,0,demo,True
+0,Shipment confirmation PO 41133,"Hi,
+PO 41133 for 4463 aluminium castings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,1,demo,True
+0,Quotation for bearing housings - RFQ 42900,"Hello,
+Please find our quotation for 3477 pcs of bearing housings as requested in RFQ 42900. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,pass,1,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@gmail.com,payments.desk@gmail.com,pass,unknown,fail,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://docs-share.example/po40641 and log in with your plant account to verify.,billing@summit-steel.example,billing@summit-steel.example,unknown,unknown,unknown,0,demo,True
+0,Invoice for PO 44088,"Dear accounts payable,
+Attached is the invoice for PO 44088. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,0,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 45105 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, nordic-castings",billing@nordic-castings-portal.example,billing@nordic-castings-portal.example,softfail,pass,fail,1,demo,True
+0,Invoice for PO 44581,"Dear accounts payable,
+Attached is the invoice for PO 44581. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,pass,0,demo,True
+0,Shipment confirmation PO 45930,"Hi,
+PO 45930 for 1896 aluminium castings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,unknown,0,demo,True
+0,Quotation for injection-moulded covers - RFQ 48327,"Hello,
+Please find our quotation for 1218 pcs of injection-moulded covers as requested in RFQ 48327. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,1,demo,True
+0,Shipment confirmation PO 44978,"Hi,
+PO 44978 for 797 injection-moulded covers left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,pass,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 48017 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, summit-steel",billing@summitsteel.example,payments.desk@gmail.com,softfail,unknown,unknown,0,demo,True
+0,Shipment confirmation PO 43727,"Hi,
+PO 43727 for 3056 PCB assemblies left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,0,demo,True
+0,Invoice for PO 44915,"Dear accounts payable,
+Attached is the invoice for PO 44915. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,0,demo,True
+1,Your shipment is on hold at customs,Your consignment of aluminium castings is on hold pending customs payment. Confirm your credentials at http://secure-orion-plastics.example/verify today or the delivery will be returned.,billing@orionplastics.example,billing@orionplastics.example,unknown,pass,fail,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,0,demo,True
+0,Updated drawing rev C for injection-moulded covers,"Hello quality team,
+We uploaded revision C of the injection-moulded covers drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,0,demo,True
+0,Invoice for PO 41129,"Dear accounts payable,
+Attached is the invoice for PO 41129. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 49577 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, summit-steel",billing@summit-steel-portal.example,billing@summit-steel-portal.example,pass,fail,unknown,1,demo,True
+0,Quotation for steel brackets - RFQ 40887,"Hello,
+Please find our quotation for 906 pcs of steel brackets as requested in RFQ 40887. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,1,demo,True
+0,Updated drawing rev C for PCB assemblies,"Hello quality team,
+We uploaded revision C of the PCB assemblies drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,0,demo,True
+0,Updated drawing rev C for aluminium castings,"Hello quality team,
+We uploaded revision C of the aluminium castings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,0,demo,True
+0,Quotation for steel brackets - RFQ 48041,"Hello,
+Please find our quotation for 3771 pcs of steel brackets as requested in RFQ 48041. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,1,demo,True
+0,Quotation for bearing housings - RFQ 49424,"Hello,
+Please find our quotation for 4909 pcs of bearing housings as requested in RFQ 49424. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,0,demo,True
+0,Updated drawing rev C for aluminium castings,"Hello quality team,
+We uploaded revision C of the aluminium castings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,1,demo,True
+0,Quotation for PCB assemblies - RFQ 45238,"Hello,
+Please find our quotation for 4524 pcs of PCB assemblies as requested in RFQ 45238. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,pass,0,demo,True
+0,Quotation for aluminium castings - RFQ 42503,"Hello,
+Please find our quotation for 1852 pcs of aluminium castings as requested in RFQ 42503. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Shipment confirmation PO 44375,"Hi,
+PO 44375 for 4599 bearing housings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,unknown,1,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@acme-bearings-portal.example,payments.desk@gmail.com,fail,fail,unknown,1,demo,True
+0,Invoice for PO 41512,"Dear accounts payable,
+Attached is the invoice for PO 41512. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+0,Shipment confirmation PO 47428,"Hi,
+PO 47428 for 3088 PCB assemblies left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,1,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@gmail.com,billing@gmail.com,unknown,fail,fail,0,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@gmail.com,payments.desk@gmail.com,softfail,fail,fail,0,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 45267 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, kestrel-electronics",billing@kestrel-electronicz.example,payments.desk@gmail.com,fail,unknown,fail,1,demo,True
+0,Quotation for injection-moulded covers - RFQ 49224,"Hello,
+Please find our quotation for 919 pcs of injection-moulded covers as requested in RFQ 49224. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,1,demo,True
+0,Shipment confirmation PO 48922,"Hi,
+PO 48922 for 1941 M8 hex bolts left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,0,demo,True
+0,Quotation for steel brackets - RFQ 43457,"Hello,
+Please find our quotation for 2267 pcs of steel brackets as requested in RFQ 43457. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,pass,0,demo,True
+0,Invoice for PO 45147,"Dear accounts payable,
+Attached is the invoice for PO 45147. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,0,demo,True
+0,Quotation for injection-moulded covers - RFQ 49246,"Hello,
+Please find our quotation for 322 pcs of injection-moulded covers as requested in RFQ 49246. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://secure-nordic-castings.example/verify and log in with your plant account to verify.,billing@nordic-castings-portal.example,payments.desk@gmail.com,pass,pass,unknown,0,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@gmail.com,payments.desk@gmail.com,fail,unknown,fail,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://203.0.113.244/login and log in with your plant account to verify.,billing@orion-plasticz.example,payments.desk@gmail.com,fail,unknown,fail,0,demo,True
+0,Shipment confirmation PO 44563,"Hi,
+PO 44563 for 3889 bearing housings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,1,demo,True
+0,Updated drawing rev C for steel brackets,"Hello quality team,
+We uploaded revision C of the steel brackets drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,0,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@delta-fastenerz.example,payments.desk@gmail.com,pass,pass,unknown,0,demo,True
+0,Shipment confirmation PO 41982,"Hi,
+PO 41982 for 2130 aluminium castings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,pass,1,demo,True
+1,Purchase order 43349 - action required,"Hello,
+Please review the attached purchase order 43349 for PCB assemblies and confirm within 24 hours. Sign in to view the document: http://203.0.113.244/login
+Regards",billing@acmebearings.example,payments.desk@gmail.com,unknown,unknown,fail,0,demo,True
+0,Invoice for PO 45529,"Dear accounts payable,
+Attached is the invoice for PO 45529. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,unknown,1,demo,True
+1,Your shipment is on hold at customs,Your consignment of PCB assemblies is on hold pending customs payment. Confirm your credentials at http://secure-orion-plastics.example/verify today or the delivery will be returned.,billing@gmail.com,payments.desk@gmail.com,softfail,pass,unknown,0,demo,True
+0,Updated drawing rev C for bearing housings,"Hello quality team,
+We uploaded revision C of the bearing housings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,pass,0,demo,True
+1,Your shipment is on hold at customs,Your consignment of M8 hex bolts is on hold pending customs payment. Confirm your credentials at http://203.0.113.151/login today or the delivery will be returned.,billing@delta-fastenerz.example,payments.desk@gmail.com,pass,fail,fail,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,0,demo,True
+0,Quotation for injection-moulded covers - RFQ 41983,"Hello,
+Please find our quotation for 4736 pcs of injection-moulded covers as requested in RFQ 41983. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,unknown,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 49795 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, orion-plastics",billing@orion-plastics-portal.example,payments.desk@gmail.com,fail,pass,unknown,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,1,demo,True
+0,Quotation for injection-moulded covers - RFQ 47699,"Hello,
+Please find our quotation for 2485 pcs of injection-moulded covers as requested in RFQ 47699. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,1,demo,True
+0,Invoice for PO 49707,"Dear accounts payable,
+Attached is the invoice for PO 49707. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,0,demo,True
+0,Quotation for M8 hex bolts - RFQ 41519,"Hello,
+Please find our quotation for 3212 pcs of M8 hex bolts as requested in RFQ 41519. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,1,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://secure-nordic-castings.example/verify and log in with your plant account to verify.,billing@gmail.com,payments.desk@gmail.com,pass,pass,fail,0,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 48032 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, summit-steel",billing@summitsteel.example,billing@summitsteel.example,unknown,pass,fail,0,demo,True
+0,Invoice for PO 41713,"Dear accounts payable,
+Attached is the invoice for PO 41713. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,1,demo,True
+0,Invoice for PO 44377,"Dear accounts payable,
+Attached is the invoice for PO 44377. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,unknown,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 41140 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, summit-steel",billing@gmail.com,billing@gmail.com,pass,unknown,unknown,0,demo,True
+0,Invoice for PO 47668,"Dear accounts payable,
+Attached is the invoice for PO 47668. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,0,demo,True
+0,Shipment confirmation PO 44198,"Hi,
+PO 44198 for 3121 steel brackets left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Updated drawing rev C for injection-moulded covers,"Hello quality team,
+We uploaded revision C of the injection-moulded covers drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, kestrel-electronics",contact@kestrel-electronics.example,contact@kestrel-electronics.example,pass,pass,pass,0,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@acme-bearings-portal.example,billing@acme-bearings-portal.example,pass,pass,fail,1,demo,True
+1,Your shipment is on hold at customs,Your consignment of PCB assemblies is on hold pending customs payment. Confirm your credentials at http://secure-delta-fasteners.example/verify today or the delivery will be returned.,billing@gmail.com,billing@gmail.com,softfail,fail,unknown,0,demo,True
+0,Invoice for PO 41127,"Dear accounts payable,
+Attached is the invoice for PO 41127. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,1,demo,True
+1,Request from the CEO - confidential,"I need you to process a supplier payment of 48,500 EUR today. I'm in meetings, do not discuss this with anyone. Reply with confirmation as soon as it is done.",billing@gmail.com,billing@gmail.com,softfail,fail,fail,1,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 40616 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, orion-plastics",billing@gmail.com,billing@gmail.com,pass,unknown,fail,0,demo,True
+0,Shipment confirmation PO 40659,"Hi,
+PO 40659 for 354 M8 hex bolts left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://docs-share.example/po43846 and log in with your plant account to verify.,billing@acmebearings.example,payments.desk@gmail.com,pass,pass,fail,0,demo,True
+0,Shipment confirmation PO 40409,"Hi,
+PO 40409 for 2353 M8 hex bolts left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,unknown,0,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+0,Shipment confirmation PO 47956,"Hi,
+PO 47956 for 4043 aluminium castings left our warehouse today. Tracking details are in the attached packing list. Expected arrival at your dock is next Tuesday.
+Logistics, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,unknown,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://docs-share.example/po41234 and log in with your plant account to verify.,billing@kestrel-electronicz.example,payments.desk@gmail.com,unknown,pass,unknown,0,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 48991 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, nordic-castings",billing@nordic-castingz.example,payments.desk@gmail.com,softfail,unknown,fail,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://203.0.113.38/login and log in with your plant account to verify.,billing@orion-plasticz.example,payments.desk@gmail.com,pass,unknown,fail,0,demo,True
+0,Updated drawing rev C for PCB assemblies,"Hello quality team,
+We uploaded revision C of the PCB assemblies drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, delta-fasteners",contact@delta-fasteners.example,contact@delta-fasteners.example,pass,pass,pass,1,demo,True
+1,Your shipment is on hold at customs,Your consignment of bearing housings is on hold pending customs payment. Confirm your credentials at http://bit.ly/3xQ45383 today or the delivery will be returned.,billing@nordic-castingz.example,billing@nordic-castingz.example,softfail,pass,unknown,0,demo,True
+0,Invoice for PO 46924,"Dear accounts payable,
+Attached is the invoice for PO 46924. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,0,demo,True
+0,Updated drawing rev C for aluminium castings,"Hello quality team,
+We uploaded revision C of the aluminium castings drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, orion-plastics",contact@orion-plastics.example,contact@orion-plastics.example,pass,pass,pass,1,demo,True
+1,Purchase order 41476 - action required,"Hello,
+Please review the attached purchase order 41476 for PCB assemblies and confirm within 24 hours. Sign in to view the document: http://docs-share.example/po41476
+Regards",billing@delta-fastenerz.example,billing@delta-fastenerz.example,softfail,pass,unknown,1,demo,True
+0,Invoice for PO 48502,"Dear accounts payable,
+Attached is the invoice for PO 48502. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, nordic-castings",contact@nordic-castings.example,contact@nordic-castings.example,pass,pass,pass,1,demo,True
+0,Quotation for steel brackets - RFQ 40964,"Hello,
+Please find our quotation for 1975 pcs of steel brackets as requested in RFQ 40964. Lead time is 4 weeks. Prices are valid for 30 days. Let us know if you need drawings.
+Best regards,
+Sales, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,1,demo,True
+0,Updated drawing rev C for M8 hex bolts,"Hello quality team,
+We uploaded revision C of the M8 hex bolts drawing to the shared supplier portal you already use. Tolerances on the mounting holes changed. Please confirm receipt at the next weekly call.
+Engineering, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,1,demo,True
+0,Planned maintenance on line 3,"Team,
+Line 3 will be down for preventive maintenance on Saturday 06:00-14:00. Spindle bearings will be replaced. Contact the plant engineering office with questions.
+Plant Engineering",eng@factory.example,eng@factory.example,pass,pass,pass,0,demo,True
+1,URGENT: updated bank details before today's payment,"Dear accounts payable,
+Due to an audit our bank account has changed. Please update the payment details for PO 46018 immediately and use the new account below for the outstanding invoice. Keep this confidential until the audit ends.
+New IBAN: DE89 3704 0044 0532 0130 00
+Finance, delta-fasteners",billing@deltafasteners.example,payments.desk@gmail.com,unknown,fail,fail,0,demo,True
+1,Critical firmware update for CNC controllers,Maintenance notice: a critical update must be installed on all CNC controllers today. Download the update here http://bit.ly/3xQ48619 and log in with your plant account to verify.,billing@gmail.com,payments.desk@gmail.com,unknown,pass,fail,0,demo,True
+0,Invoice for PO 44438,"Dear accounts payable,
+Attached is the invoice for PO 44438. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, summit-steel",contact@summit-steel.example,contact@summit-steel.example,pass,pass,pass,0,demo,True
+0,Invoice for PO 42925,"Dear accounts payable,
+Attached is the invoice for PO 42925. Payment terms are net 60 to the account already on file. No change to our banking details.
+Finance, acme-bearings",contact@acme-bearings.example,contact@acme-bearings.example,pass,pass,pass,0,demo,True

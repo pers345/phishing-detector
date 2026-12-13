@@ -33,7 +33,7 @@ def pick_thresholds(y_true, scores, target_recall: float, target_precision: floa
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--model", choices=["text", "hybrid", "meta_rf"], required=True)
+    ap.add_argument("--model", choices=["text", "hybrid", "meta_lr", "meta_rf"], required=True)
     ap.add_argument("--data", type=Path, required=True, help="folder with train.csv and val.csv")
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--target-recall", type=float, default=0.95)

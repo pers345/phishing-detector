@@ -64,7 +64,7 @@ def main() -> None:
     df = pd.read_csv(args.input)
     is_syn = df["synthetic"].astype(str).str.lower() == "true"
     if args.include_synthetic:
-        print("WARNING: synthetic rows used as training data (smoke test only, not for reported results)")
+        print("NOTE: synthetic rows used as training data; label any reported results as synthetic")
         synthetic, df = df.iloc[0:0], dedupe(df)
     else:
         synthetic, df = df[is_syn], dedupe(df[~is_syn])

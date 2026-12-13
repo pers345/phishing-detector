@@ -38,9 +38,15 @@ python -m src.evaluate --model models/baseline_b.joblib --file data/processed/st
 streamlit run app/dashboard.py
 ```
 
+**Reproduce every number and figure in the report with one command:**
+
+```bash
+python scripts/run_experiments.py      # ~15 s on a laptop; writes reports/
+```
+
 Run the tests with `pytest`. GitHub Actions runs them plus a synthetic smoke test on every push.
 
-The demo corpus is template-generated, so near-perfect scores on it mean nothing; it only proves the pipeline runs.
+All current results come from a synthetic corpus (2,000 generated emails in two writing styles, with hard cases and 2% label noise). They demonstrate the method, not real-world accuracy; rerun on approved public data before drawing conclusions.
 
 ## Repository layout
 
@@ -53,7 +59,7 @@ src/split.py       deduplication and stratified train/val/test split
 src/features.py    URL, sender, workflow-cue and missingness features
 src/model.py       pipelines, scoring, decision bands, explanations
 src/train.py       baseline A (TF-IDF + LR), baseline B (hybrid), random forest
-scripts/           synthetic demo-data generator
+scripts/           synthetic data generator, run_experiments.py (full evaluation)
 src/evaluate.py    precision, recall, F1, FPR, PR-AUC, PR curve, thresholds
 app/dashboard.py   Streamlit analyst view, local only
 models/            saved .joblib pipelines (not committed)

@@ -24,8 +24,12 @@ DEFAULT_THRESHOLDS = {"review": 0.5, "high": 0.8}
 
 
 def join_text(X: pd.DataFrame) -> pd.Series:
-    """Subject + body as one string (subject repeated to give it extra weight)."""
-    return (X["subject"].fillna("") + " " + X["subject"].fillna("") + " " + X["body"].fillna("")).str.strip()
+    """Subject + body as one string (subject repeated to give it extra weight).
+
+    Digits are replaced by 0 so the model cannot memorise specific PO,
+    invoice or phone numbers (a shortcut that does not generalise)."""
+    text = X["subject"].fillna("") + " " + X["subject"].fillna("") + " " + X["body"].fillna("")
+    return text.str.replace(r"\d", "0", regex=True).str.strip()
 
 
 def _text_name(transformer, input_features):
@@ -45,13 +49,16 @@ def _meta_branch() -> Pipeline:
 
 
 def build_pipeline(kind: str, C: float = 1.0) -> Pipeline:
-    """kind: 'text' (baseline A), 'hybrid' (baseline B), 'meta_rf' (random forest on metadata)."""
+    """kind: 'text' (baseline A), 'hybrid' (baseline B), 'meta_lr' (metadata only, for ablation), 'meta_rf' (random forest on metadata)."""
     if kind == "text":
         feats = ColumnTransformer([("text", _text_branch(), INPUT_COLUMNS)])
         clf = LogisticRegression(C=C, class_weight="balanced", max_iter=2000, random_state=RANDOM_SEED)
     elif kind == "hybrid":
         feats = ColumnTransformer([("text", _text_branch(), INPUT_COLUMNS),
                                    ("meta", _meta_branch(), INPUT_COLUMNS)])
+        clf = LogisticRegression(C=C, class_weight="balanced", max_iter=2000, random_state=RANDOM_SEED)
+    elif kind == "meta_lr":
+        feats = ColumnTransformer([("meta", _meta_branch(), INPUT_COLUMNS)])
         clf = LogisticRegression(C=C, class_weight="balanced", max_iter=2000, random_state=RANDOM_SEED)
     elif kind == "meta_rf":
         feats = ColumnTransformer([("meta", MetadataFeatures(), INPUT_COLUMNS)])

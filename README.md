@@ -46,7 +46,7 @@ python scripts/run_experiments.py      # ~15 s on a laptop; writes reports/
 
 Run the tests with `pytest`. GitHub Actions runs them plus a synthetic smoke test on every push.
 
-All current results come from a synthetic corpus (2,000 generated emails in two writing styles, with hard cases and 2% label noise). They demonstrate the method, not real-world accuracy; rerun on approved public data before drawing conclusions.
+All current results come from a synthetic corpus (1,600 generated emails in two writing styles, with hard cases and 2% label noise). They demonstrate the method, not real-world accuracy; rerun on approved public data before drawing conclusions.
 
 ## Repository layout
 

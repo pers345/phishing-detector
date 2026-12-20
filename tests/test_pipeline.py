@@ -58,3 +58,9 @@ def test_band():
     assert band(0.9, th) == "High priority review"
     assert band(0.5, th) == "Review"
     assert band(0.1, th) == "Lower risk"
+
+
+def test_missing_reply_to_is_not_a_mismatch():
+    rec = build_record(1, "Hi", "Body", "a@northbank.example")
+    rec["reply_to_domain"] = float("nan")  # as read back from a CSV
+    assert "Reply-To domain differs from sender domain" not in explain_metadata(rec)

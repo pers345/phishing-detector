@@ -28,7 +28,7 @@
         "review": 0.2637,
         "high": 0.5334
       },
-      "train_seconds": 1.65
+      "train_seconds": 1.63
     },
     "hybrid": {
       "C": 1.0,
@@ -37,7 +37,7 @@
         "review": 0.5915,
         "high": 0.5915
       },
-      "train_seconds": 1.9
+      "train_seconds": 1.87
     },
     "meta_rf": {
       "C": 1.0,
@@ -46,7 +46,7 @@
         "review": 0.1598,
         "high": 0.8589
       },
-      "train_seconds": 0.86
+      "train_seconds": 0.84
     }
   },
   "top_text_terms_hybrid": [

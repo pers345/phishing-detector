@@ -62,6 +62,8 @@ def row_features(row: dict, known_domains: list[str]) -> list[float]:
     hosts = str(row.get("urls") or "").split()
     sender = str(row.get("sender_domain") or "")
     reply = str(row.get("reply_to_domain") or "")
+    sender = "" if sender == "nan" else sender  # empty CSV cells arrive as NaN
+    reply = "" if reply == "nan" else reply
     text = f"{row.get('subject', '')} {row.get('body', '')}"
     auth = [str(row.get(k, "unknown")) for k in ("spf", "dkim", "dmarc")]
     feats = [

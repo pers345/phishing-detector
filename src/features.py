@@ -1,7 +1,7 @@
 """Structured (non-text) features for the hybrid model.
 
-These are context signals, not proof of fraud: legitimate supplier mail
-often has external domains, attachments and payment wording too.
+These are context signals, not proof of fraud: legitimate business and
+personal mail often has external domains, attachments and payment wording too.
 Missing metadata is encoded explicitly, never treated as benign or malicious.
 """
 from __future__ import annotations
@@ -20,15 +20,15 @@ FREE_MAIL = {
 SHORTENERS = {"bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "buff.ly", "cutt.ly", "rb.gy", "tiny.cc"}
 IP_HOST_RE = re.compile(r"^\d{1,3}(?:\.\d{1,3}){3}$")
 
-# Manufacturing workflow cues (proposal section 4.3). Used as features, never as rules.
+# Common phishing cues (proposal section 4.3). Used as features, never as rules.
 CUES = {
-    "cue_payment_change": r"\b(new|updated|changed?|revised)\b.{0,40}\b(bank|account|payment details|remittance|iban)\b",
+    "cue_payment_change": r"\b(new|updated?|changed?|revised)\b.{0,40}\b(bank|account|payment details|remittance|iban|salary|direct deposit)\b",
     "cue_urgency": r"\b(urgent|immediately|asap|within 24 hours|today|final notice|overdue)\b",
     "cue_credentials": r"\b(password|log ?in|sign ?in|verify your|confirm your|credentials|re-?activate)\b",
-    "cue_purchase_order": r"\b(purchase order|p\.?o\.?\s?#?\d*|quotation|rfq)\b",
+    "cue_account_suspension": r"\b(suspended|locked|disabled|closed|unusual activity|unauthori[sz]ed)\b",
     "cue_invoice": r"\b(invoice|remittance|payment due|outstanding balance)\b",
-    "cue_shipment_hold": r"\b(shipment|delivery|parcel|customs|consignment)\b.{0,40}\b(hold|held|suspended|delayed|pending)\b",
-    "cue_software_update": r"\b(firmware|critical update|security patch|download the update)\b",
+    "cue_delivery_fee": r"\b(parcel|delivery|package|customs|shipment)\b.{0,60}\b(fee|charge|pay|failed|held)\b",
+    "cue_prize_reward": r"\b(congratulations|you have won|winner|prize|claim your|refund of|gift cards?)\b",
     "cue_secrecy": r"\b(confidential|do not (tell|share|discuss)|keep this between)\b",
 }
 _CUE_RES = {k: re.compile(v, re.I | re.S) for k, v in CUES.items()}
@@ -87,7 +87,7 @@ class MetadataFeatures(BaseEstimator, TransformerMixin):
     """sklearn transformer: DataFrame of records -> numeric feature matrix.
 
     `known_domains` is learned from legitimate training mail so the
-    look-alike check compares senders against real supplier domains.
+    look-alike check compares senders against domains seen in legitimate mail.
     """
 
     def __init__(self, max_known: int = 200):
@@ -124,8 +124,9 @@ def explain_metadata(row: dict) -> list[str]:
         "cue_payment_change": "Asks to change bank or payment details",
         "cue_urgency": "Urgency or deadline pressure",
         "cue_credentials": "Asks for login or credentials",
-        "cue_shipment_hold": "Claims a shipment is on hold",
-        "cue_software_update": "Asks to download an update",
+        "cue_account_suspension": "Claims the account is suspended or locked",
+        "cue_delivery_fee": "Asks to pay a delivery or customs fee",
+        "cue_prize_reward": "Promises a prize, refund or gift card",
         "cue_secrecy": "Asks for secrecy",
     }
     return [m for k, m in msgs.items() if f.get(k)]

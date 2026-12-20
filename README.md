@@ -1,6 +1,6 @@
-# AI-Based Phishing Detection for Smart Manufacturing
+# AI-Based Phishing Email Detection
 
-An offline academic prototype that scores manufacturing-related emails (quotations, purchase orders, invoices, shipping and maintenance notices) for phishing risk and explains *why*, so a human analyst can make the final call.
+An offline academic prototype that scores emails for phishing risk and explains *why*, so a person or a security analyst can make the final call. It covers the everyday phishing people and organisations receive: fake bank and account-suspension alerts, parcel-fee scams, tax refunds and prizes, credential-harvesting document shares, invoice and payroll fraud, and boss impersonation.
 
 > **Prototype only.** It never connects to a live inbox, never opens attachments or URLs, and never deletes messages. Scores are review recommendations and can be wrong.
 
@@ -30,7 +30,7 @@ python -m src.train --model hybrid --data data/processed --out models/baseline_b
 # 4. Evaluate on validation (use --split test only once, in week 10)
 python -m src.evaluate --model models/baseline_b.joblib --split val
 
-#    Manufacturing stress set (RQ3)
+#    Scenario stress set (RQ3)
 python -m src.ingest --input data/synthetic/stress_set.csv --output data/processed/stress_set.csv
 python -m src.evaluate --model models/baseline_b.joblib --file data/processed/stress_set.csv
 
@@ -53,7 +53,7 @@ All current results come from a synthetic corpus (1,600 generated emails in two 
 ```
 data/raw/          real datasets, never committed (see .gitignore)
 data/processed/    de-identified records and split files (not committed)
-data/synthetic/    manufacturing stress-test emails, every row marked SYNTHETIC
+data/synthetic/    synthetic corpus and scenario stress set, every row marked SYNTHETIC
 src/ingest.py      safe parsing, record schema, de-identification
 src/split.py       deduplication and stratified train/val/test split
 src/features.py    URL, sender, workflow-cue and missingness features
@@ -85,7 +85,7 @@ tests/             unit tests
 
 - **RQ1** How well does TF-IDF + logistic regression separate phishing from legitimate email?
 - **RQ2** Do URL, sender and authentication features improve on text alone?
-- **RQ3** How does performance change on manufacturing-themed and cross-source holdouts?
+- **RQ3** How does performance change on hand-written scenarios and on a held-out source?
 - **RQ4** Which threshold balances high phishing recall with manageable false alarms?
 
 ## Team

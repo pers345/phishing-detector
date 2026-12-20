@@ -29,7 +29,7 @@ def test_missing_auth_is_unknown_not_fail():
 
 def test_metadata_features_shape_and_cues():
     rec = build_record(1, "Urgent: new bank account", "Update the payment details immediately http://bit.ly/x",
-                       "a@summitsteel.example", "b@gmail.com")
+                       "a@northbank.example", "b@gmail.com")
     X = MetadataFeatures().fit(pd.DataFrame([rec])).transform(pd.DataFrame([rec]))
     assert X.shape == (1, len(FEATURE_NAMES))
     cues = explain_metadata(rec)
@@ -38,7 +38,7 @@ def test_metadata_features_shape_and_cues():
 
 
 def test_dedupe_removes_near_duplicates():
-    df = pd.DataFrame({"subject": ["PO 123", "PO 456", "Hello"], "body": ["Ship today", "Ship today", "x"], "label": [0, 0, 0]})
+    df = pd.DataFrame({"subject": ["Order 123", "Order 456", "Hello"], "body": ["Shipped today", "Shipped today", "x"], "label": [0, 0, 0]})
     assert len(dedupe(df)) == 2
 
 

@@ -70,9 +70,9 @@ tab_paste, tab_file = st.tabs(["Paste one email", "Upload .eml or CSV batch"])
 
 with tab_paste:
     with st.form("paste"):
-        sender = st.text_input("From", "billing@summitsteel.example")
+        sender = st.text_input("From", "security@northbannk.example")
         reply_to = st.text_input("Reply-To (optional)", "")
-        subject = st.text_input("Subject", "URGENT: updated bank details before today's payment")
+        subject = st.text_input("Subject", "Your account has been suspended")
         body = st.text_area("Body (plain text)", height=180)
         go = st.form_submit_button("Score")
     if go:

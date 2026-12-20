@@ -1,97 +1,97 @@
 {
   "sizes": {
-    "train": 836,
-    "val": 180,
-    "test": 180,
+    "train": 835,
+    "val": 179,
+    "test": 179,
     "holdout": 399,
     "stress": 10
   },
   "prevalence": {
-    "train": 0.258,
-    "test": 0.261,
+    "train": 0.26,
+    "test": 0.263,
     "holdout": 0.248
   },
   "models": {
     "text": {
-      "C": 0.3,
-      "val_pr_auc": 0.9258,
+      "C": 0.1,
+      "val_pr_auc": 0.9665,
       "thresholds": {
-        "review": 0.2367,
-        "high": 0.3669
+        "review": 0.6014,
+        "high": 0.6014
       },
       "train_seconds": 0.26
     },
     "meta_lr": {
-      "C": 10.0,
-      "val_pr_auc": 0.876,
+      "C": 3.0,
+      "val_pr_auc": 0.9102,
       "thresholds": {
-        "review": 0.0446,
-        "high": 0.6845
+        "review": 0.2637,
+        "high": 0.5334
       },
-      "train_seconds": 1.72
+      "train_seconds": 1.65
     },
     "hybrid": {
-      "C": 10.0,
-      "val_pr_auc": 0.9058,
+      "C": 1.0,
+      "val_pr_auc": 0.9262,
       "thresholds": {
-        "review": 0.0261,
-        "high": 0.6863
+        "review": 0.5915,
+        "high": 0.5915
       },
-      "train_seconds": 1.96
+      "train_seconds": 1.9
     },
     "meta_rf": {
       "C": 1.0,
-      "val_pr_auc": 0.8856,
+      "val_pr_auc": 0.901,
       "thresholds": {
-        "review": 0.0215,
-        "high": 0.6867
+        "review": 0.1598,
+        "high": 0.8589
       },
-      "train_seconds": 0.94
+      "train_seconds": 0.86
     }
   },
   "top_text_terms_hybrid": [
-    "sales granite",
-    "our new",
-    "file line",
-    "blanks drawing",
-    "the gear",
-    "000",
-    "bolts dear",
-    "housings has",
-    "regards lumen",
-    "tooling",
-    "granite",
-    "granite tooling",
-    "share",
-    "drawings",
-    "with our"
+    "our",
+    "have",
+    "send",
+    "the signed",
+    "following our",
+    "me",
+    "please send",
+    "me the",
+    "following",
+    "signed",
+    "send me",
+    "call please",
+    "contract and",
+    "contract",
+    "call"
   ],
   "example_explanation": {
-    "subject": "Revised remittance details for invoice INV-2207",
+    "subject": "Your account has been suspended",
     "top_terms": [
       [
-        "cue_payment_change",
-        7.003493022146703
-      ],
-      [
-        "reply_to_mismatch",
-        2.8040608724736993
-      ],
-      [
         "sender_lookalike",
-        0.7562702083595277
+        4.035867997382307
+      ],
+      [
+        "has_ip_url",
+        2.5022512316152086
       ],
       [
         "dmarc_fail",
-        0.5871380462871313
+        1.8180087634756277
       ],
       [
-        "our new",
-        0.32842136276387063
+        "url_domain_mismatch",
+        0.6059548429354771
       ],
       [
-        "payments",
-        0.26402435508098054
+        "spf_fail",
+        0.44832008027545195
+      ],
+      [
+        "cue_credentials",
+        0.4081515500640594
       ]
     ]
   }

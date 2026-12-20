@@ -1,3 +1,3 @@
-"""AI-based phishing detection prototype for smart manufacturing."""
+"""AI-based phishing detection prototype for email."""
 
 RANDOM_SEED = 42

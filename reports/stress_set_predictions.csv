@@ -1,11 +1,11 @@
 scenario,label,subject,score_text,score_hybrid,decision_hybrid
-invoice_fraud,1,Revised remittance details for invoice INV-2207,0.712,1.0,High priority review
-credential_request,1,PO 48812 shared with you,0.602,0.866,High priority review
-logistics_urgency,1,Delivery suspended - confirm address,0.757,1.0,High priority review
-domain_impersonation,1,Quotation follow-up RFQ 41120,0.492,0.904,High priority review
-executive_impersonation,1,Confidential request,0.799,1.0,High priority review
-maintenance_update,1,Mandatory PLC firmware patch,0.626,1.0,High priority review
-benign_payment_update,0,Notice: bank change confirmed by phone,0.424,0.021,Lower risk
-benign_urgent_po,0,Urgent: PO 47710 needed today for line restart,0.324,0.029,Review
-benign_shipment_delay,0,Shipment delayed one day,0.411,0.047,Review
-benign_portal_login,0,Annual supplier self-assessment,0.462,0.391,Review
+account_suspension,1,Your account has been suspended,0.645,1.0,High priority review
+parcel_fee,1,Delivery attempt failed - action required,0.625,0.999,High priority review
+tax_refund,1,You are due a tax refund,0.689,1.0,High priority review
+lookalike_document,1,Contract shared with you,0.671,0.982,High priority review
+boss_gift_cards,1,Quick favour,0.675,0.957,High priority review
+payroll_change,1,Update my direct deposit,0.631,0.715,High priority review
+genuine_signin_alert,0,New sign-in to your account,0.366,0.088,Lower risk
+requested_password_reset,0,Reset your password,0.365,0.049,Lower risk
+renewal_reminder,0,Your subscription renews soon,0.373,0.058,Lower risk
+it_maintenance,0,Planned email maintenance on Saturday,0.493,0.072,Lower risk

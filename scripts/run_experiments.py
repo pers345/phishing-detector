@@ -4,7 +4,7 @@
 
 Steps: ingest -> dedup + split (source_b held out) -> train 4 models with C and
 thresholds chosen on validation -> evaluate once on test, the cross-source
-holdout and the manufacturing stress set -> ablation table and figures.
+holdout and the Scenario stress set -> ablation table and figures.
 
 Everything runs offline. Outputs go to reports/ (results.json, tables, PNGs).
 """
@@ -140,14 +140,11 @@ def fig_ablation(res):
 
 
 def fig_confusion(res):
-    r = res[(res.kind == "hybrid") & (res.split == "test")].iloc[0]
-    n_leg, n_phi = r.tn + r.fp, r.tp + r.fn
-    fp_h = int(round(r.fpr_high * n_leg))
-    tp_h = int(round(r.recall_high * n_phi))
-    mats = [(np.array([[r.tn, r.fp], [r.fn, r.tp]]), f"Review band (score >= {r.review_threshold:.2f})"),
-            (np.array([[n_leg - fp_h, fp_h], [n_phi - tp_h, tp_h]]), f"High-priority band (score >= {r.high_threshold:.2f})")]
+    rows = [res[(res.kind == "hybrid") & (res.split == sp)].iloc[0] for sp in ("test", "holdout")]
+    titles = [f"In-source test (n = {int(rows[0].n)})", f"Cross-source holdout (n = {int(rows[1].n)})"]
     fig, axes = plt.subplots(1, 2, figsize=(7.6, 3.2))
-    for ax, (cm, title) in zip(axes, mats):
+    for ax, r, title in zip(axes, rows, titles):
+        cm = np.array([[r.tn, r.fp], [r.fn, r.tp]])
         ax.imshow(cm, cmap="Blues", vmin=0, vmax=cm.sum())
         for i in range(2):
             for j in range(2):
@@ -158,7 +155,7 @@ def fig_confusion(res):
         ax.set(xlabel="Model decision", title=title)
         ax.title.set_fontsize(9)
     axes[0].set_ylabel("True label")
-    fig.suptitle(f"Model B on the test set (n = {int(r.n)})", fontsize=10)
+    fig.suptitle(f"Model B at its validation-chosen threshold ({rows[0].review_threshold:.2f})", fontsize=10)
     fig.tight_layout()
     fig.savefig(REPORTS / "fig_confusion_hybrid_test.png", dpi=200)
     plt.close(fig)
@@ -178,8 +175,10 @@ def fig_threshold(scores, val, bundle):
     ax.plot(ts, rec, color="#d1495b", lw=2, label="Recall")
     ax.plot(ts, prec, color="#2a6fdb", lw=2, label="Precision")
     ax.plot(ts, fpr, color="#444", lw=1.5, ls="--", label="False-positive rate")
-    for key, lab in [("review", "Review"), ("high", "High priority")]:
-        t = bundle["thresholds"][key]
+    th = bundle["thresholds"]
+    marks = [("review", "Review"), ("high", "High priority")] if th["review"] != th["high"] else [("review", "Chosen threshold")]
+    for key, lab in marks:
+        t = th[key]
         ax.axvline(t, color="#888", lw=1, ls=":")
         ax.text(t + 0.01, 0.05 if key == "review" else 0.15, f"{lab} {t:.2f}", fontsize=8, color="#555")
     ax.set(xlabel="Score threshold", ylabel="Rate", ylim=(0, 1.03), title="Model B threshold trade-off (validation set)")
